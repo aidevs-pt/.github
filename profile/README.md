@@ -32,7 +32,7 @@
 </p>
 
 <p align="center">
-  <a href="https://youtu.be/0O-GpZJCyO8"><img src="https://github.com/aidevs-pt/.github/raw/main/profile/media/meet-arrumo.gif" width="720" alt="Meet Arrumo, a video made entirely in Arrumo"></a>
+  <a href="https://youtu.be/_rHNcW_wdwc"><img src="https://github.com/aidevs-pt/.github/raw/main/profile/media/arrumo-in-42-seconds.gif" width="720" alt="Stop starting over: the AI video editor that takes notes. A video made entirely in Arrumo"></a>
 </p>
 
 <p align="center"><sub>Every video on our channel is made entirely in Arrumo. People only reviewed and approved each step.</sub></p>
